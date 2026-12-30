@@ -12,6 +12,7 @@
 
 <p align="center">
   <strong><a href="https://github.com/jiabenguiyin/DMRStudio/releases/latest/download/DMRStudio-Setup-1.1.exe">Download for Windows ↓</a></strong> &nbsp; · &nbsp;
+  <strong><a href="https://www.bilibili.com/video/BV1Q72CzkEnr/">▶ Watch the 1.1 trailer on Bilibili</a></strong> &nbsp; · &nbsp;
   <a href="https://github.com/jiabenguiyin/DMRStudio/releases/latest">Release notes and checksums</a> &nbsp; · &nbsp;
   <a href="docs/quick-start.en.md">Quick start</a> &nbsp; · &nbsp;
   <a href="https://github.com/jiabenguiyin/DMRStudio/issues">Report an issue</a>

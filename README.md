@@ -12,6 +12,7 @@
 
 <p align="center">
   <strong><a href="https://github.com/jiabenguiyin/DMRStudio/releases/latest/download/DMRStudio-Setup-1.1.exe">下载 Windows 安装包 ↓</a></strong> &nbsp; · &nbsp;
+  <strong><a href="https://www.bilibili.com/video/BV1Q72CzkEnr/">▶ B 站观看 1.1 宣传片</a></strong> &nbsp; · &nbsp;
   <a href="https://github.com/jiabenguiyin/DMRStudio/releases/latest">更新日志与校验值</a> &nbsp; · &nbsp;
   <a href="docs/quick-start.md">新手教程</a> &nbsp; · &nbsp;
   <a href="https://github.com/jiabenguiyin/DMRStudio/issues">反馈问题</a>
