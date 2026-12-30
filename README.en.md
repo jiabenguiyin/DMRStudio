@@ -7,7 +7,7 @@
 
 <h1 align="center">DMR Studio 1.1</h1>
 
-<p align="center"><strong>Record livestreams, render danmaku and edit highlights on Windows.</strong></p>
+<p align="center"><strong>Automatically record livestreams on Windows, keep the live chat and publish multipart replays.</strong></p>
 <p align="center"><a href="README.md">简体中文</a> · English &nbsp; / &nbsp; Windows x64 &nbsp; / &nbsp; build 44</p>
 
 <p align="center">
@@ -35,16 +35,25 @@ Home shows which rooms are recording, how long each session has run and where yo
 | <a href="docs/screenshots/v1.1/en-schedule.png"><img src="docs/screenshots/v1.1/en-schedule.png" alt="Schedule a three-hour recording window in dark mode" width="440"></a> | <a href="docs/screenshots/v1.1/en-danmaku.png"><img src="docs/screenshots/v1.1/en-danmaku.png" alt="Preview scrolling comments at 80% opacity in the top third of the picture" width="440"></a> |
 | Set a monitoring window or choose the one, three or six-hour preset. | Adjust size, speed and density. Test readability against light and dark scenes. |
 
-## Turn a long stream into a one-minute clip
+## From live monitoring to a multipart replay
 
-<a href="docs/screenshots/v1.1/en-advanced.png"><img src="docs/screenshots/v1.1/en-advanced.png" alt="Advanced editor with transitions, keyframes, overlays, captions and an audio waveform" width="100%"></a>
+<a href="docs/screenshots/v1.1/en-tasks.png"><img src="docs/screenshots/v1.1/en-tasks.png" alt="Recording Tasks with live status, recording status and output folders for multiple rooms" width="100%"></a>
 
-1. **Record automatically.** Open **Recording Tasks**, enter a room URL, choose an output folder, enable the task and start the engine. Check both the room and the recording status on the [monitor cards](docs/screenshots/v1.1/en-tasks.png).
-2. **Choose the moment.** Import a recording or a local file into the [Video Editor](docs/screenshots/v1.1/en-workbench.png). Press <kbd>S</kbd> to split a clip, then drag its edges to fine-tune the cut. In the Material Library, use chat activity, volume and event markers where available.
-3. **Transcribe the replay.** Open **Captions** for the entire timeline, or right-click a single clip with audio. Studio splits audio longer than 15 minutes into sections, then joins the captions on the original timeline. Resume an interrupted run, review each line or export one SRT file.
-4. **Finish and publish.** Add captions to the timeline and choose **Advanced → Copy timeline** to work with picture-in-picture, transitions, masks and keyframes. Export a local video or review a submission to Bilibili or YouTube in the Upload Center.
+1. **Monitor multiple rooms.** Paste a room URL into **Recording Tasks**, choose an output folder, enable the task and start the engine. Leave monitoring active or set a time window using your PC’s local clock.
+2. **Save long streams in parts.** At `1800` seconds per segment, an uninterrupted two-hour stream gives you about four files. Home shows separate timers for the session and the current segment. A stream that resumes within the configured wait period stays in the same session.
+3. **Keep the video and live chat.** For supported rooms, enable **Record danmaku** and **Render danmaku version after recording**. Studio can render one segment while recording the next. Turn off automatic cleanup to keep source videos and ASS files for future renders.
+4. **Organize and publish replays.** Find sessions, segment counts and output folders in Recording History. Choose **Do not upload** for local archives. For Bilibili, authorize an account, then choose the original, the danmaku version or both. Later segments of the same session are appended to the corresponding submission for each version.
 
-**Whisper Tiny** is built in. Choose **FunASR** for Mandarin, **Faster-Whisper** for multilingual audio or **WhisperX** for Mandarin timestamp alignment. Both editors share the optional models, which run locally after download.
+**Only want the danmaku version on Bilibili?** Enable automatic rendering and danmaku uploads, then disable source video uploads. Follow progress in the Render Center and Upload Center. See the [recording and publishing guide](docs/quick-start.en.md).
+
+<details>
+<summary>Optional tools for captions and highlights</summary>
+
+Import a replay into the [Video Editor](docs/screenshots/v1.1/en-workbench.png). Press <kbd>S</kbd> to split a segment or open the [advanced editor](docs/screenshots/v1.1/en-advanced.png) for overlays, transitions, masks and keyframes.
+
+Transcribe long recordings in sections, review a single draft with the original timestamps and export SRT. Whisper Tiny is built in. FunASR, Faster-Whisper and WhisperX run locally after an initial download.
+
+</details>
 
 ## Install or upgrade
 
@@ -55,9 +64,9 @@ Home shows which rooms are recording, how long each session has run and where yo
 
 ## Common questions
 
-**Does Studio automatically pick highlights?**
+**What happens if a streamer goes offline briefly?**
 
-Recording segments split files by duration. Transcription sections keep speech recognition manageable and leave the original video intact. You choose the moments to keep in the player or timeline.
+Check **Wait after stream ends (minutes)** in the task settings. With a 15-minute wait, a stream that returns after five minutes stays in the same session. Studio cannot recover footage from the offline interval. Longer waits delay final processing.
 
 **How do I request original quality on Bilibili?**
 

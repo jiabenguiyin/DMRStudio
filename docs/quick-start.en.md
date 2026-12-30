@@ -1,8 +1,8 @@
-# From your first recording to a finished clip
+# From live monitoring to a multipart Bilibili replay
 
 [Project home](../README.en.md) · [Supported platforms](platforms.en.md) · [简体中文](quick-start.md)
 
-For **DMR Studio 1.1 on Windows**. Already have a recording? Skip to [Edit and caption a replay](#edit-and-caption-a-replay).
+For **DMR Studio 1.1 on Windows**. For a local archive, follow the first two sections. Before publishing, check the account and which version you want to share.
 
 ## Install or upgrade
 
@@ -21,13 +21,29 @@ To upgrade, stop the engine, wait for renders and uploads to finish, quit Studio
 
 **For original quality on Bilibili**, sign in under **Upload Accounts**, set your default account and verify the login. Under **System Settings → General and Appearance**, turn on **Use the default Bilibili account for live-stream quality**. Save and restart the engine. Actual quality depends on the room and account.
 
+## Check the recording status
+
+- Room status describes the stream. Task status describes what Studio is doing. The session timer keeps counting when Studio starts a new segment and resets the segment timer.
+- Set **Wait after stream ends (minutes)** for brief interruptions. With a 15-minute wait, a stream that returns after five minutes stays in the same session. Missing footage cannot be recovered, and a longer wait delays final processing.
+- In Recording History, search by creator or date, check the number of segments and open the output folder. Turn off **Clean files after processing** to keep the originals.
+
 ## Render danmaku
 
 Open **Danmaku Rendering**. Try **80% opacity, 100% font size and One third**. A lower opacity makes the text more transparent. Placement limits the part of the screen used for comments. Density adjusts spacing between rows. Check both preview backgrounds.
 
 - To render automatically, enable chat capture and **Render danmaku version after recording**.
-- To upload only the rendered version, enable the danmaku video and disable the source video in the upload settings. Authorize the account first.
 - Use **Render Center** to check progress. Keep the original and its matching ASS file to render again with different settings.
+
+## Publish a multipart replay to Bilibili
+
+For example, a two-hour stream with 1,800-second segments can produce four parts. To keep the original files locally and publish only the danmaku version, follow these steps.
+
+1. Authorize Bilibili under **Upload Accounts** and verify the login. Choose Bilibili in the recording task and check the account, category, title and tags.
+2. Enable video, danmaku capture and automatic rendering. Enable danmaku uploads and turn off source uploads. If you select both versions, each has a separate submission.
+3. Save the task. Later eligible segments from the same session are added to the corresponding submission. Bilibili submissions become public after review, so make sure you have permission to publish the replay. The number of files can vary with stream duration, interruptions and short final segments. Check the minimum length setting if the last part is missing.
+4. Check automatic jobs in **Upload Center**. To pick files manually, use **Select videos** in Recording History. Check existing uploads before submitting the same files again.
+
+Editing is optional. A full replay can go straight to the upload queue.
 
 ## Edit and caption a replay
 

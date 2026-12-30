@@ -7,7 +7,7 @@
 
 <h1 align="center">DMR Studio 1.1</h1>
 
-<p align="center"><strong>在 Windows 上自动录制直播、渲染弹幕、剪辑回放。</strong></p>
+<p align="center"><strong>开播自动录，回放带弹幕。支持多直播间监控和 B 站分 P 投稿。</strong></p>
 <p align="center">简体中文 · <a href="README.en.md">English</a> &nbsp; / &nbsp; Windows x64 &nbsp; / &nbsp; build 44</p>
 
 <p align="center">
@@ -35,16 +35,25 @@
 | <a href="docs/screenshots/v1.1/zh-schedule.png"><img src="docs/screenshots/v1.1/zh-schedule.png" alt="深色主题下设置三小时录制排期" width="440"></a> | <a href="docs/screenshots/v1.1/zh-danmaku.png"><img src="docs/screenshots/v1.1/zh-danmaku.png" alt="预览 80% 不透明度和顶部三分之一屏的弹幕" width="440"></a> |
 | 在「排期与配置」设定监控时段，或直接选录 1、3、6 小时。 | 调整字号、速度、密度和覆盖范围，切换明暗背景检查可读性。 |
 
-## 从一场直播剪出一分钟
+## 从开播监控到 B 站分 P 投稿
 
-<a href="docs/screenshots/v1.1/zh-advanced.png"><img src="docs/screenshots/v1.1/zh-advanced.png" alt="专业剪辑显示转场、关键帧、视频叠加、文字轨和音频波形" width="100%"></a>
+<a href="docs/screenshots/v1.1/zh-tasks.png"><img src="docs/screenshots/v1.1/zh-tasks.png" alt="录播管理的监控卡片显示各直播间的开播状态、录制状态与输出目录入口" width="100%"></a>
 
-1. **开播自动录。** 进入「录播管理」，粘贴直播间链接，选好输出目录，启用任务并启动引擎。用[监控卡片](docs/screenshots/v1.1/zh-tasks.png)查看房间和任务状态。
-2. **找到想保留的一段。** 在[剪辑工作台](docs/screenshots/v1.1/zh-workbench.png)导入录制历史或本地文件，按 <kbd>S</kbd> 分割，拖动片段两端微调。素材库的回放播放器还可以按可用的弹幕热度、音量和事件定位。
-3. **给长回放加字幕。** 点「字幕」识别整条时间线，或右键一个有声片段。超过 15 分钟时自动分段，按原时间码合成一份草稿。可以中断续识别、逐句校对和导出 SRT。
-4. **精剪和投稿。** 把字幕添加到时间线，点「专业剪辑 → 复制多轨工程」继续调整画中画、转场、蒙版和关键帧。导出成片后按需前往上传中心，支持 B 站和 YouTube 投稿。
+1. **同时监控多个直播间。** 在「录播管理」粘贴直播间链接，选好保存目录，启用任务并启动引擎。保持 Studio 和引擎运行，可以一直等开播，也可以按本机时间设置监控时段。
+2. **按时长分段保存。** 例如把分段时长设为 `1800` 秒，连续直播两小时约有四段。主页分别显示本场时长和当前分段进度。主播短暂断播后，在设置的等待时间内复播，仍归入同一场。
+3. **保留原片和弹幕。** 对支持弹幕的直播间，打开「记录弹幕」和「录制后自动渲染弹幕版」。上一段进入渲染队列时，下一段可以继续录制。想留底或日后换样式重渲染，请关闭自动清理并保留对应的 ASS 文件。
+4. **按场次管理回放。** 在「录制历史」查找场次、分段数和目录。只想保存到本机，选择「不上传」。要自动投稿，先授权 B 站账号，再选择上传原片、弹幕版或两者。同场同版本的后续分段会追加到对应稿件。
 
-内置 **Whisper Tiny**。中文直播可选 **FunASR**，多语言可选 **Faster-Whisper**，中文时间码精调可选 **WhisperX**。可选模型首次下载后在本机运行，两种编辑器共用。
+**只上传弹幕版**　开启自动渲染和「上传弹幕版」，关闭「上传原片」。在「渲染中心」与「上传中心」查看进度。具体操作见[录播与投稿教程](docs/quick-start.md)。
+
+<details>
+<summary>可选工具 · 给回放加字幕或剪出片段</summary>
+
+[剪辑工作台](docs/screenshots/v1.1/zh-workbench.png)可以从录制历史导入文件，按 <kbd>S</kbd> 分割片段。需要画中画、转场、蒙版或关键帧时，再进入[专业剪辑](docs/screenshots/v1.1/zh-advanced.png)。
+
+长回放可按原时间码分段识别，合并成一份字幕草稿，逐句校对后导出 SRT。内置 Whisper Tiny，可选 FunASR、Faster-Whisper 和 WhisperX。可选模型首次下载后在本机运行。
+
+</details>
 
 ## 安装和升级
 
@@ -55,9 +64,9 @@
 
 ## 常用问题
 
-**分段录制会自动挑出精彩片段吗？**
+**主播断播几分钟又回来，会拆成两场吗？**
 
-分段录制按时长保存视频。字幕分段只用于语音识别，不切原片。精彩片段的起止位置由你在播放器或时间线上选择。
+在任务高级设置里看「下播后等待（分钟）」。例如设置 15 分钟，主播在 5 分钟后复播，仍按同一场处理。等待期间没有直播信号的内容无法补录。等待时间越长，整场收尾也越晚。
 
 **B 站登录后就能录原画吗？**
 
@@ -69,7 +78,7 @@
 
 ## 文档与反馈
 
-[第一次录制与剪辑](docs/quick-start.md) · [平台支持与限制](docs/platforms.md) · [YAML 配置与迁移](docs/yaml-configuration.md) · [English guide](docs/quick-start.en.md)
+[第一次录播与投稿](docs/quick-start.md) · [平台支持与限制](docs/platforms.md) · [YAML 配置与迁移](docs/yaml-configuration.md) · [English guide](docs/quick-start.en.md)
 
 请只录制、下载和发布你有权使用的内容。遇到问题时，在 [Issues](https://github.com/jiabenguiyin/DMRStudio/issues) 附上版本号、复现步骤和脱敏后的诊断信息。请勿公开 Cookie、登录二维码或密钥。
 
