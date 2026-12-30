@@ -32,7 +32,9 @@
 
 DMR Studio 是一款用于录制主播直播间的 Windows 桌面程序。它将录制、弹幕渲染、上传、任务管理和常用设置整合在图形化界面中，让新手也能比较容易地上手。程序的录制与处理工作主要在自己的电脑上完成。
 
-## 1.1 新功能
+## 1.1 界面与新功能
+
+- **液态玻璃界面**。录制主页、剪辑工作台、专业剪辑和托盘菜单采用统一外观。在系统设置中可以切换经典外观、浅色或深色主题，也可以单独关闭动效。
 
 - **长回放自动字幕**。在剪辑工作台或专业剪辑中打开「字幕」，选择整条时间线或单个片段。超过 15 分钟会自动分段，按原时间码合并为一份字幕，支持中断后继续识别、校对和导出 SRT。
 - **本机识别**。内置 Whisper Tiny。中文直播推荐 FunASR，也可按需下载 Faster-Whisper 或 WhisperX。可选识别包首次下载后，两种编辑器都能离线使用。
@@ -126,7 +128,7 @@ DMR Studio 主要面向**直播流录制与录播任务管理**，并非只依�
 
 ## 当前版本与更新
 
-**DMR Studio 1.1 · build 43** 已发布。前往 [GitHub Releases](https://github.com/jiabenguiyin/DMRStudio/releases) 下载安装包并查看更新说明。
+**DMR Studio 1.1 · build 44** 已发布。前往 [GitHub Releases](https://github.com/jiabenguiyin/DMRStudio/releases) 下载安装包并查看更新说明。
 
 ## 反馈与说明
 

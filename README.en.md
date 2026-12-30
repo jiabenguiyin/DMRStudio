@@ -34,6 +34,8 @@ It is designed to record live streams, manage recording jobs, save and render as
 
 ## What's new in 1.1
 
+- **Liquid Glass interface.** The dashboard, editing workbench, advanced editor and tray menu now share a consistent look. In Settings you can switch to Classic, choose a light or dark theme, or turn off motion independently.
+
 - **Captions for long replays.** In either editor, choose Captions and select a clip or the whole timeline. Studio splits long recordings into 15-minute sections, joins them on the original timeline and lets you resume interrupted runs. Review the draft or export one SRT file.
 - **On-device transcription.** Whisper Tiny is included. For Mandarin, try FunASR. Faster-Whisper and WhisperX are also available. Both editors share the optional models and work offline after setup.
 - **From replay to upload.** Browse iCreate replays, find moments with the danmaku activity chart and trim clips for multitrack or advanced editing. The upload center handles submissions, new parts and receipts.
@@ -125,7 +127,7 @@ Recording and processing primarily take place on your local computer. Uploading 
 
 ## Releases and Feedback
 
-**DMR Studio 1.1 · build 43** is available. See [Releases](https://github.com/jiabenguiyin/DMRStudio/releases) for Windows installers and release notes.
+**DMR Studio 1.1 · build 44** is available. See [Releases](https://github.com/jiabenguiyin/DMRStudio/releases) for Windows installers and release notes.
 
 For installation issues, recording failures, danmaku problems or application errors, please open an [Issue](https://github.com/jiabenguiyin/DMRStudio/issues). Include reproduction steps, software version and relevant screenshots if possible. **Never share login cookies, access tokens or account credentials publicly.**
 
