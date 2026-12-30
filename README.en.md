@@ -32,6 +32,13 @@ It is designed to record live streams, manage recording jobs, save and render as
 
 **Languages:** Simplified Chinese and English. Switch between them in **System Settings → Interface Language**. You do not need a separate English installer.
 
+## What's new in 1.1
+
+- **Captions for long replays.** In either editor, choose Captions and select a clip or the whole timeline. Studio splits long recordings into 15-minute sections, joins them on the original timeline and lets you resume interrupted runs. Review the draft or export one SRT file.
+- **On-device transcription.** Whisper Tiny is included. For Mandarin, try FunASR. Faster-Whisper and WhisperX are also available. Both editors share the optional models and work offline after setup.
+- **From replay to upload.** Browse iCreate replays, find moments with the danmaku activity chart and trim clips for multitrack or advanced editing. The upload center handles submissions, new parts and receipts.
+- **Local MCP access.** Create a separate client configuration in Settings. Access is read-only by default. Keep the generated key private.
+
 ## Product Demo Video
 
 **DMR Studio 1.0 — 32-second introduction.** See the Windows livestream recording workflow, automatic recording when a stream goes live, danmaku rendering, and optional video uploads.
@@ -118,7 +125,7 @@ Recording and processing primarily take place on your local computer. Uploading 
 
 ## Releases and Feedback
 
-The current public product version is **v1.0**. See [Releases](https://github.com/jiabenguiyin/DMRStudio/releases) for the available installer and latest release details.
+**DMR Studio 1.1 · build 43** is available. See [Releases](https://github.com/jiabenguiyin/DMRStudio/releases) for Windows installers and release notes.
 
 For installation issues, recording failures, danmaku problems or application errors, please open an [Issue](https://github.com/jiabenguiyin/DMRStudio/issues). Include reproduction steps, software version and relevant screenshots if possible. **Never share login cookies, access tokens or account credentials publicly.**
 
