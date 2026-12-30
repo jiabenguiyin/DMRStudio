@@ -1,137 +1,83 @@
-# DMR Studio — Windows 直播录播软件｜自动录制、弹幕录制与录播管理
-
-<p align="center"><strong>语言 / Language：</strong> <a href="README.md">简体中文</a> · <a href="README.en.md">English</a></p>
-
 <p align="center">
-  <img src="branding/LOGO.png" alt="DMR Studio 直播录播与弹幕录制管理软件" width="360">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="branding/dmrstudio-dark.svg">
+    <img src="branding/dmrstudio-light.svg" width="84" alt="DMR Studio">
+  </picture>
 </p>
 
-<p align="center">
-  一款面向 Windows 用户的<b>直播自动录制与录播管理工具</b>。<br>
-  使用图形界面管理直播间监控、自动录制、分段录像、弹幕录制、弹幕渲染与视频上传，尽量减少新手的配置负担。
-</p>
+<h1 align="center">DMR Studio 1.1</h1>
+
+<p align="center"><strong>在 Windows 上自动录制直播、渲染弹幕、剪辑回放。</strong></p>
+<p align="center">简体中文 · <a href="README.en.md">English</a> &nbsp; / &nbsp; Windows x64 &nbsp; / &nbsp; build 44</p>
 
 <p align="center">
-  <img alt="Platform" src="https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white">
-  <img alt="Edition" src="https://img.shields.io/badge/Edition-Desktop%20App-111111">
-  <img alt="Installer" src="https://img.shields.io/badge/Delivery-Installer-0EA5E9">
-  <img alt="Status" src="https://img.shields.io/badge/Maintenance-Long--Term-16A34A">
-</p>
-
-<p align="center">
-  <a href="https://github.com/jiabenguiyin/DMRStudio/releases">下载 Windows 安装包</a> ·
-  <a href="https://github.com/jiabenguiyin/DMRStudio/releases">查看更新日志</a> ·
+  <strong><a href="https://github.com/jiabenguiyin/DMRStudio/releases/latest/download/DMRStudio-Setup-1.1.exe">下载 Windows 安装包 ↓</a></strong> &nbsp; · &nbsp;
+  <a href="https://github.com/jiabenguiyin/DMRStudio/releases/latest">更新日志与校验值</a> &nbsp; · &nbsp;
+  <a href="docs/quick-start.md">新手教程</a> &nbsp; · &nbsp;
   <a href="https://github.com/jiabenguiyin/DMRStudio/issues">反馈问题</a>
 </p>
 
-<p align="center"><i>DMR Studio is a Windows livestream recorder with automatic recording, danmaku capture and rendering, recording task management, and video upload. English UI is available.</i></p>
-
-## DMR Studio 是什么？
-
-如果你正在寻找**直播录播软件、直播自动录制工具、弹幕录制软件**，希望不用反复手动开启录屏就能保存直播回放，可以了解一下 DMR Studio。
-
-DMR Studio 是一款用于录制主播直播间的 Windows 桌面程序。它将录制、弹幕渲染、上传、任务管理和常用设置整合在图形化界面中，让新手也能比较容易地上手。程序的录制与处理工作主要在自己的电脑上完成。
-
-## 1.1 界面与新功能
-
-- **液态玻璃界面**。录制主页、剪辑工作台、专业剪辑和托盘菜单采用统一外观。在系统设置中可以切换经典外观、浅色或深色主题，也可以单独关闭动效。
-
-- **长回放自动字幕**。在剪辑工作台或专业剪辑中打开「字幕」，选择整条时间线或单个片段。超过 15 分钟会自动分段，按原时间码合并为一份字幕，支持中断后继续识别、校对和导出 SRT。
-- **本机识别**。内置 Whisper Tiny。中文直播推荐 FunASR，也可按需下载 Faster-Whisper 或 WhisperX。可选识别包首次下载后，两种编辑器都能离线使用。
-- **从回放到投稿**。在 i创作主播库预览回放、查看弹幕热度、截取片段，进入多轨剪辑工作台或专业剪辑。上传中心可以组稿、追加分 P 和查看投稿回执。
-- **本机 MCP**。在系统设置中创建独立的客户端配置，默认只读。请妥善保存密钥。
-
-## 产品演示视频
-
-**DMR Studio 1.0 正式发布宣传片（32 秒）**：了解 Windows 直播录播、开播自动录制、弹幕渲染及自动投稿的使用场景。
-
 <p align="center">
-  <a href="https://www.bilibili.com/video/BV13rWC6qEgg" title="在哔哩哔哩观看完整宣传片">
-    <img src="docs/media/DMRStudio-v1.0-promo-preview.webp" alt="DMR Studio 产品演示：16 秒两倍速无声动态预览，点击前往 B站观看完整版" width="800">
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/v1.1/zh-home-dark.png">
+    <img src="docs/screenshots/v1.1/zh-home-light.png" width="100%" alt="主页显示两个直播间的录制时长、当前分段、渲染与上传进度">
+  </picture>
+  <br>
+  <sub>1.1 实际界面 · 使用演示数据 &nbsp; · &nbsp; <a href="docs/screenshots/v1.1/zh-home-light.png">浅色</a> &nbsp; / &nbsp; <a href="docs/screenshots/v1.1/zh-home-dark.png">深色</a></sub>
 </p>
 
-<p align="center"><strong>▶ <a href="https://www.bilibili.com/video/BV13rWC6qEgg">在 B站观看完整宣传片（含声音）</a></strong> · <a href="https://raw.githubusercontent.com/jiabenguiyin/DMRStudio/main/docs/media/DMRStudio-v1.0-promo.mp4">原版 MP4</a> · <a href="https://github.com/jiabenguiyin/DMRStudio/releases">下载 Windows 正式版</a></p>
+## 1.1 界面焕新
 
-> 上方为完整宣传片的 2 倍速无声循环预览（约 16 秒）。完整视频可在哔哩哔哩播放。具体平台可用性、录制及上传能力以实际版本与配置为准。
+打开主页就能看到哪个直播间在录、本场录了多久、当前分段录到了哪里。右上角可以直接切换浅色、深色或跟随系统。在「系统设置 → 常规与外观」可切换液态玻璃和经典外观，也可以单独关闭动效。
 
-## 软件界面预览
+| 安排下一场直播 | 先预览弹幕，再渲染 |
+| :--- | :--- |
+| <a href="docs/screenshots/v1.1/zh-schedule.png"><img src="docs/screenshots/v1.1/zh-schedule.png" alt="深色主题下设置三小时录制排期" width="440"></a> | <a href="docs/screenshots/v1.1/zh-danmaku.png"><img src="docs/screenshots/v1.1/zh-danmaku.png" alt="预览 80% 不透明度和顶部三分之一屏的弹幕" width="440"></a> |
+| 在「排期与配置」设定监控时段，或直接选录 1、3、6 小时。 | 调整字号、速度、密度和覆盖范围，切换明暗背景检查可读性。 |
 
-以下为 **DMR Studio v1.0 在 Windows 测试环境中实际运行的截图**，不是设计效果图。测试环境未添加直播任务、未登录上传账号，因此任务与渲染队列显示为空；后续版本界面可能调整。
+## 从一场直播剪出一分钟
 
-<p align="center">
-  <a href="docs/screenshots/01-home.jpg">
-    <img src="docs/screenshots/01-home.jpg" alt="DMR Studio Windows 直播录播软件首页与运行控制台" width="860">
-  </a>
-</p>
-<p align="center"><sub>首页 · 运行控制台与录制状态</sub></p>
+<a href="docs/screenshots/v1.1/zh-advanced.png"><img src="docs/screenshots/v1.1/zh-advanced.png" alt="专业剪辑显示转场、关键帧、视频叠加、文字轨和音频波形" width="100%"></a>
 
-| 直播录播任务管理 | 渲染中心 |
-|:---:|:---:|
-| <a href="docs/screenshots/02-recording-tasks.jpg"><img src="docs/screenshots/02-recording-tasks.jpg" alt="直播录制任务和直播间监控界面" width="420"></a> | <a href="docs/screenshots/03-render-center.jpg"><img src="docs/screenshots/03-render-center.jpg" alt="录播视频弹幕渲染队列和上传状态界面" width="420"></a> |
-| **录播管理** · 直播监控与任务状态 | **渲染中心** · 处理队列、异常与上传记录 |
-| <a href="docs/screenshots/04-danmaku-settings.jpg"><img src="docs/screenshots/04-danmaku-settings.jpg" alt="录播弹幕渲染字号透明度显示区域调节" width="420"></a> | <a href="docs/screenshots/05-system-settings.jpg"><img src="docs/screenshots/05-system-settings.jpg" alt="DMR Studio Windows 桌面端系统设置界面" width="420"></a> |
-| **弹幕渲染调节** · 字号、透明度与显示区域 | **系统设置** · 语言、主题及渲染编码器 |
+1. **开播自动录。** 进入「录播管理」，粘贴直播间链接，选好输出目录，启用任务并启动引擎。用[监控卡片](docs/screenshots/v1.1/zh-tasks.png)查看房间和任务状态。
+2. **找到想保留的一段。** 在[剪辑工作台](docs/screenshots/v1.1/zh-workbench.png)导入录制历史或本地文件，按 <kbd>S</kbd> 分割，拖动片段两端微调。素材库的回放播放器还可以按可用的弹幕热度、音量和事件定位。
+3. **给长回放加字幕。** 点「字幕」识别整条时间线，或右键一个有声片段。超过 15 分钟时自动分段，按原时间码合成一份草稿。可以中断续识别、逐句校对和导出 SRT。
+4. **精剪和投稿。** 把字幕添加到时间线，点「专业剪辑 → 复制多轨工程」继续调整画中画、转场、蒙版和关键帧。导出成片后按需前往上传中心，支持 B 站和 YouTube 投稿。
 
-## 主要功能
+内置 **Whisper Tiny**。中文直播可选 **FunASR**，多语言可选 **Faster-Whisper**，中文时间码精调可选 **WhisperX**。可选模型首次下载后在本机运行，两种编辑器共用。
 
-- **直播间监控与自动录制**：集中管理直播录制任务，按任务设置和直播状态运行。
-- **分段录像与文件管理**：支持分段录制，便于整理较长时间的直播素材。
-- **弹幕录制与弹幕渲染**：保存相关弹幕内容，并按配置处理带弹幕的录播视频。
-- **录播任务管理**：在桌面端添加、启用、暂停和调整任务，查看录制与运行状态。
-- **渲染与上传管理**：在录制后按配置处理视频，并使用已配置的平台账号进行上传。
-- **图形界面和托盘常驻**：集中整理常用设置，支持从系统托盘进入程序和执行快捷操作。
-- **覆盖升级尽量保留数据**：提供安装、升级与卸载入口；升级时尽量保留现有配置、任务数据和登录信息。
-- **简体中文 / English 双语界面**：在「系统设置 → 界面语言」中切换中文或英文，适合不同地区用户。
+## 安装和升级
 
-具体可用的平台、录制方式及功能以当前版本的界面和设置为准。
+[Windows 安装器](https://github.com/jiabenguiyin/DMRStudio/releases/latest/download/DMRStudio-Setup-1.1.exe) · [ZIP 安装包](https://github.com/jiabenguiyin/DMRStudio/releases/latest/download/DMRStudio-Setup-1.1-Windows.zip) · [历史版本](https://github.com/jiabenguiyin/DMRStudio/releases)
 
-## 平台兼容性与使用教程
+- EXE 和 ZIP 选一个即可。ZIP 需要完整解压，再运行其中的安装器。仅为当前用户安装时选择可写目录，为所有用户安装需要管理员权限。
+- 覆盖升级前先停止引擎，等渲染和上传结束，从托盘退出，再选择原安装目录。当前安装器未签名，校验值见[发布页](https://github.com/jiabenguiyin/DMRStudio/releases/latest)。
 
-DMR Studio 的直播平台适配实现涵盖 **B站（Bilibili）、抖音（Douyin）、虎牙（Huya）、斗鱼（Douyu）及 Twitch**，提供直播流监控、自动录播及部分平台的弹幕采集接口。具体能否录制成功，请以当前网络与平台接口状态为准；平台适配并非全部房间的实测保证。
+## 常用问题
 
-- **[Windows 直播自动录制新手教程](docs/quick-start.md)**：从下载安装、粘贴直播间链接、新建录播任务到启动引擎、验证录像文件。
-- **[平台支持列表与兼容性说明](docs/platforms.md)**：区分直播录制、弹幕录制、视频下载和 B站 / YouTube 自动投稿，避免误认功能。
+**分段录制会自动挑出精彩片段吗？**
 
-支持 **简体中文 / English 双语界面**。英文用户请查看 [English quick start](docs/quick-start.en.md) 和 [platform compatibility](docs/platforms.en.md)。
+分段录制按时长保存视频。字幕分段只用于语音识别，不切原片。精彩片段的起止位置由你在播放器或时间线上选择。
 
-## YAML 高级配置与 DanmakuRender 兼容
+**B 站登录后就能录原画吗？**
 
-需要进一步调整直播录制、弹幕样式、分段时长、FFmpeg 渲染或自动投稿？查看 **[DMR Studio YAML 配置详解](docs/yaml-configuration.md)**（兼容性说明、参数参考、四份安全配置示例），避免直接套用 DanmakuRender 上游专有参数。英文版：[YAML Configuration Guide](docs/yaml-configuration.en.md)。
+到「上传账号」验证默认账号，在「系统设置 → 常规与外观」开启「用默认 B 站账号 Cookie 获取直播原画」，保存后重启引擎。实际可用画质取决于账号权限和直播间返回的流。
 
-## 新手入门
+**可以接入本机 Agent 吗？**
 
-1. 前往 [Releases 发布页](https://github.com/jiabenguiyin/DMRStudio/releases) 下载最新 Windows 安装包。
-2. 安装后打开 DMR Studio，在图形界面中配置直播录制任务。
-3. 根据需要启用直播监控、弹幕录制、分段录制、渲染或自动上传。
-4. 从任务和状态页面查看录播进度，并在本机管理录制文件。
+在「系统设置 → Agent 接入 · MCP」创建客户端配置。默认只读，使用时保持 Studio 运行。请勿公开配置里的密钥。
 
-如果 Windows SmartScreen 提示发布者未知，请先确认安装包来自本仓库的正式 Release；当前版本安装包可能尚未进行代码签名。
+## 文档与反馈
 
-## 常见问题
+[第一次录制与剪辑](docs/quick-start.md) · [平台支持与限制](docs/platforms.md) · [YAML 配置与迁移](docs/yaml-configuration.md) · [English guide](docs/quick-start.en.md)
 
-### 这是直播录屏软件，还是直播录播工具？
+请只录制、下载和发布你有权使用的内容。遇到问题时，在 [Issues](https://github.com/jiabenguiyin/DMRStudio/issues) 附上版本号、复现步骤和脱敏后的诊断信息。请勿公开 Cookie、登录二维码或密钥。
 
-DMR Studio 主要面向**直播流录制与录播任务管理**，并非只依靠屏幕捕获来保存视频。它适合希望长期监控直播间、自动保存直播回放的用户。
+<details>
+<summary>历史演示 · DMR Studio 1.0 宣传片（32 秒）</summary>
 
-### 能当直播切片软件使用吗？
+[在哔哩哔哩观看](https://www.bilibili.com/video/BV13rWC6qEgg) · [原版 MP4](https://github.com/jiabenguiyin/DMRStudio/blob/main/docs/media/DMRStudio-v1.0-promo.mp4)
 
-录播和切片是两个不同环节。DMR Studio 支持录制、分段录像和弹幕渲染，可为后续制作**直播切片、精彩片段、短视频剪辑**保留素材；但**分段录制不等于自动识别精彩片段**，请勿将它理解为已经具备全自动智能切片功能。
+</details>
 
-### 不熟悉命令行也能用吗？
-
-产品的设计目标就是降低操作门槛。常见录播任务与设置可以通过 Windows 桌面界面完成，不需要先研究复杂的命令行操作。
-
-### 需要把直播视频上传到云端吗？
-
-录制与处理主要在本机进行；是否启用视频上传及上传到何处，由相应任务配置决定。
-
-## 当前版本与更新
-
-**DMR Studio 1.1 · build 44** 已发布。前往 [GitHub Releases](https://github.com/jiabenguiyin/DMRStudio/releases) 下载安装包并查看更新说明。
-
-## 反馈与说明
-
-- 如遇到录制失败、弹幕问题、任务异常或安装错误，请前往 [Issues](https://github.com/jiabenguiyin/DMRStudio/issues) 反馈。
-- 建议提供复现步骤、Windows 系统版本、软件版本以及必要的截图或诊断信息；请勿公开 Cookie、Token 或其他登录凭据。
-- 本仓库用于产品介绍和安装包发布，应用源码另行维护。
+本仓库提供产品介绍、使用文档和 Windows 安装包。应用源码单独维护。

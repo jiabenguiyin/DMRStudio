@@ -2,7 +2,9 @@
 
 [English README](../README.en.md) · [简体中文](yaml-configuration.md) · [Quick start](quick-start.en.md) · [Supported platforms](platforms.en.md)
 
-This guide is grounded in **DMR Studio v1.0** configuration-loader, task-generation, YAML editor, import, and recording-engine code. It is informed by the [DanmakuRender v5 upstream user guide](https://github.com/SmallPeaches/DanmakuRender/blob/v5/docs/usage.md), but **Studio is not guaranteed to support every field or feature in the latest upstream release**.
+> **DMR Studio 1.1** · Open **Scheduling & Config → Full Config & Migration** to import an existing setup. Back up your files first. Importing replaces `global.yml` and matching task files. The new editor includes structure navigation, find and replace, a diff preview and conflict checks. See the [quick start](quick-start.en.md) for recording and editing.
+
+The parameter reference below is grounded in **DMR Studio v1.0** configuration-loader, task-generation, YAML editor, import, and recording-engine code. It is informed by the [DanmakuRender v5 upstream user guide](https://github.com/SmallPeaches/DanmakuRender/blob/v5/docs/usage.md), but **Studio is not guaranteed to support every field or feature in the latest upstream release**.
 
 ## 1. YAML files and the execution pipeline
 

@@ -2,7 +2,9 @@
 
 [项目主页](../README.md) · [English](yaml-configuration.en.md) · [新手教程](quick-start.md) · [平台兼容性](platforms.md)
 
-本手册基于 **DMR Studio v1.0 源码** 的配置加载器、桌面配置编辑器、任务生成器、旧配置导入器和录制/渲染/上传引擎编写，并参考 [DanmakuRender v5 官方使用指南](https://github.com/SmallPeaches/DanmakuRender/blob/v5/docs/usage.md) 和 [上游配置样例](https://github.com/SmallPeaches/DanmakuRender/tree/v5/configs)。本文是重新整理的 Studio 使用说明，**不等同于“DanmakuRender 全部配置直接兼容”**。随后的版本请以实际程序为准。
+> **DMR Studio 1.1**　打开「排期与配置 → 完整配置与迁移」导入已有配置。确认前先备份，导入会替换当前 `global.yml` 和同名任务配置。新版 YAML 编辑器支持结构导航、查找替换、差异预览和保存冲突检查。只想先录制或剪辑时，直接看[新手教程](quick-start.md)。
+
+下方参数参考基于 **DMR Studio v1.0 源码** 的配置加载器、桌面配置编辑器、任务生成器、旧配置导入器和录制/渲染/上传引擎编写，并参考 [DanmakuRender v5 官方使用指南](https://github.com/SmallPeaches/DanmakuRender/blob/v5/docs/usage.md) 和 [上游配置样例](https://github.com/SmallPeaches/DanmakuRender/tree/v5/configs)。本文是重新整理的 Studio 使用说明，**不等同于“DanmakuRender 全部配置直接兼容”**。随后的版本请以实际程序为准。
 
 ## 1. 工作原理：GUI、YAML、引擎怎样配合？
 

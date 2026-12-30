@@ -1,64 +1,55 @@
-# DMR Studio Quick Start — Automatic Livestream Recording on Windows
+# From your first recording to a finished clip
 
-[Project home](../README.en.md) · [Platform compatibility](platforms.en.md) · [简体中文](quick-start.md)
+[Project home](../README.en.md) · [Supported platforms](platforms.en.md) · [简体中文](quick-start.md)
 
-For **DMR Studio v1.0** on Windows. Both **English** and Simplified Chinese are supported. Follow the labels in your installed version if the interface changes.
+For **DMR Studio 1.1 on Windows**. Already have a recording? Skip to [Edit and caption a replay](#edit-and-caption-a-replay).
 
-## 1. Install and launch
+## Install or upgrade
 
-1. Download the Windows installer from the official [GitHub Releases](https://github.com/jiabenguiyin/DMRStudio/releases).
-2. Install DMR Studio, launch it, and use **Quick Start** for the introductory walkthrough.
-3. The **Home** page shows the runtime console, recording engine, and task status.
-4. Choose **System Settings → Interface Language → English**, then **Save Settings** if you need to change the language.
+Download the EXE from the [latest release](https://github.com/jiabenguiyin/DMRStudio/releases/latest) or extract the ZIP completely and run the installer inside. Choose a writable folder for the current user. An all-users installation requires administrator privileges.
 
-If SmartScreen displays an unknown-publisher warning, verify the release source before running the file.
+To upgrade, stop the engine, wait for renders and uploads to finish, quit Studio from the tray and select the existing folder. The installer is unsigned. Compare the download and SHA-256 checksum with the release page.
 
-## 2. Create a livestream recording task
+## Record a livestream
 
-1. Open **Recording Tasks → New Task** (or **Create Task**).
-2. Fill in **Task Name** and paste a **Stream URL**.
-3. Example livestream URL formats (illustrative IDs only, **not verified active streams**):
-   - Bilibili: `https://live.bilibili.com/123456`
-   - Douyin: `https://live.douyin.com/123456`
-   - Huya: `https://www.huya.com/123456`
-   - Douyu: `https://www.douyu.com/123456`
-4. Set an **Output Directory** with enough free disk space and write permission.
-5. Enable **Record video**. Enable **Record danmaku** only if live-chat capture is needed and available.
-6. For your first test, keep **Render danmaku version after recording** off and choose **Upload to → Do not upload**. Add rendering or upload after basic recording succeeds.
-7. Save the task.
+1. In **Recording Tasks**, create a task. Enter a name and paste the URL of a room you have permission to record.
+2. Choose a writable **Output Directory** with enough free space. Enable **Record video** and optionally **Record danmaku**. For a first test, choose **Upload to → Do not upload**.
+3. To save a new file every half hour, set **Segment length (seconds)** to `1800`. Set a monitoring window in **Scheduling & Config** if needed. Schedules use local time.
+4. Save and enable the task. Select **Start Engine**. Studio waits until the room is live. Check the session and segment timers on Home, then open the task folder to confirm that Studio is writing the recording.
 
-Platform-specific stream and danmaku adapters are present for Bilibili, Douyin, Huya, Douyu, and others. That does **not** guarantee continuous compatibility with every stream. See [supported platforms](platforms.en.md).
+![Recording tasks with room and task states](screenshots/v1.1/en-tasks.png)
 
-## 3. Start the engine and confirm output
+**For original quality on Bilibili**, sign in under **Upload Accounts**, set your default account and verify the login. Under **System Settings → General and Appearance**, turn on **Use the default Bilibili account for live-stream quality**. Save and restart the engine. Actual quality depends on the room and account.
 
-1. On **Home** or **Recording Tasks**, click **Start Engine**.
-2. Check whether the task is enabled and the streamer is live. Confirm the recording state.
-3. If the stream is offline, the task may wait for a later monitoring cycle.
-4. When a stream is live, inspect the output directory for an **actual video file**. Check logs for any errors.
-5. For long recordings, use **Advanced Settings → Segment length (seconds)**. Segmented recordings are not automatically identified highlight clips.
+## Render danmaku
 
-## 4. Danmaku rendering and uploads
+Open **Danmaku Rendering**. Try **80% opacity, 100% font size and One third**. A lower opacity makes the text more transparent. Placement limits the part of the screen used for comments. Density adjusts spacing between rows. Check both preview backgrounds.
 
-- **Record danmaku** captures chat only when supported by the platform interface.
-- **Danmaku Rendering** provides controls for font size, opacity, scroll speed, and display placement.
-- **Render Center** lists render queues, candidate videos, errors, and upload results.
-- **Upload to** offers **Do not upload / Bilibili / YouTube**. Set up account authorization under **Upload Accounts** first. Upload rights, platform rules, API restrictions, and quotas may apply.
+- To render automatically, enable chat capture and **Render danmaku version after recording**.
+- To upload only the rendered version, enable the danmaku video and disable the source video in the upload settings. Authorize the account first.
+- Use **Render Center** to check progress. Keep the original and its matching ASS file to render again with different settings.
 
-## 5. Troubleshooting
+## Edit and caption a replay
 
-| Problem | Check first |
-|---|---|
-| Task created, but no recording | Engine started, task enabled, streamer live, valid URL? |
-| Cannot load room information | URL accessible in a browser, network and platform access restrictions? |
-| Platform marked unverified | Treat as experimental, not guaranteed support |
-| Video is saved without danmaku | Danmaku enabled and currently available for the platform? |
-| No automatic render | Auto-render enabled, source and danmaku files present, errors in Render Center? |
-| Upload failed | Account authorization, rights, moderation rules, quotas |
+![Text, overlays, video and audio tracks in the Video Editor](screenshots/v1.1/en-workbench.png)
 
-For help, open an [Issue](https://github.com/jiabenguiyin/DMRStudio/issues) with your Windows version, DMR Studio version, reproduction steps and sanitized logs. **Never publish cookies, access tokens, keys, or private account details.**
+1. In **Video Editor**, import a file or pick a recording. Double-click the media or drag it onto the main track. Press Space to play or pause, `S` to split and `Ctrl+Z` to undo. Drag either end to trim.
+2. Open **Captions** to transcribe the timeline, or right-click an audible clip and select **Transcribe clip**. Whisper Tiny is built in. Try FunASR for Mandarin, Faster-Whisper for multilingual audio or WhisperX for Mandarin alignment.
+3. Studio automatically divides audio longer than 15 minutes into sections. It reads up to six extra seconds on each side of a boundary and joins the results on the original timeline. The source video stays intact.
+4. Select a timecode to seek and use the speaker button to hear a line. Edit the text or open **Edit SRT** to change timing. Add captions to the timeline or export the SRT before closing.
+5. Choose **Advanced → Copy timeline** to adjust transitions, keyframes and layers. Allow disk space for the copy. Alternatively, use **Export video** in the workbench and check **Exports**.
 
-## Livestream clips vs automatic highlight detection
+**Resume a run** by returning to the same project, range, audio tracks and recognition settings. Select **Resume**. Studio keeps up to eight incomplete runs locally for seven days. If progress is available only on the current page, keep it open.
 
-DMR Studio is for **livestream recording, segmented video files, danmaku capture, rendering, and optional uploads**. These features can supply footage for editing livestream clips. They do **not** mean that DMR Studio automatically detects highlights and creates short clips.
+## Troubleshooting
 
-See also: [platform compatibility](platforms.en.md) · [real English interface screenshots](../README.en.md#screenshots).
+| Symptom | Check |
+| --- | --- |
+| No recording | Engine, task switch, schedule, live status, folder permissions and free space |
+| No captions | Muted tracks or clips, solo mode and language settings |
+| No rendered video | Chat capture, the rendering switch and errors in Render Center |
+| No upload | Authorization, selected version, minimum duration, queue and platform quota |
+
+When reporting an [issue](https://github.com/jiabenguiyin/DMRStudio/issues), include your build number, reproduction steps and redacted diagnostics. Keep cookies, QR codes and credentials private.
+
+[Platform support](platforms.en.md) · [YAML and configuration migration](yaml-configuration.en.md)

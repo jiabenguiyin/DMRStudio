@@ -1,29 +1,26 @@
-# Supported Platforms — DMR Studio Livestream Recorder
+# DMR Studio 1.1 platform support
 
-[English README](../README.en.md) · [Quick start](quick-start.en.md) · [简体中文](platforms.md)
+[Project home](../README.en.md) · [Quick start](quick-start.en.md) · [简体中文](platforms.md)
 
-This document describes platform integration in **DMR Studio v1.0**, a Windows **livestream recorder** with **automatic stream recording**, **danmaku recording**, and **danmaku rendering** features.
+## Live rooms and chat
 
-**Having an adapter does not mean every platform or live room has been verified.** Third-party APIs, login challenges, and networking conditions can change.
+These integrations are included in the desktop app. Available streams, quality levels and chat depend on the room, account access, network and platform interfaces.
 
-## Livestream and danmaku integrations
+| Platform | Recording | Danmaku or chat | Notes |
+| --- | --- | --- | --- |
+| Bilibili | Supported | Supported | [Verify the default account](quick-start.en.md#record-a-livestream) to request original quality. |
+| Douyin | Supported | Supported | Use the full URL from the live room. |
+| Huya | Supported | Supported | Try the Automatic download engine first for long sessions. |
+| Douyu | Supported | Supported | Video and chat can have different connection states. |
+| Twitch | Supported | Supported | Access may depend on region, network and account permissions. |
+| NetEase CC | Discontinued | Discontinued | Existing configurations are retained. |
 
-| Platform | Stream API adapter | Danmaku / live chat adapter | Notes |
-|---|---|---|---|
-| **Bilibili** | Present | Present | Confirm on a real accessible stream |
-| **Douyin** | Present | Present | Platform validation may change |
-| **Huya** | Present | Present | Confirm current room access |
-| **Douyu** | Present | Present | Confirm current room access |
-| **Twitch** | Present | Present | Regional networking and API restrictions may apply |
-| **NetEase CC** | Legacy code present | Legacy code present | Application UI marks its live service as discontinued; do not consider it a currently functioning source |
+Other URLs may be marked **Unverified**. Try a short recording and check the video and chat files separately.
 
-Other URLs may use generic parsing or be marked **Unverified**; that does not imply universal site compatibility.
+## Replays, downloads and uploads
 
-## Livestream recording vs video download vs video upload
+- **Replay editing.** The Material Library lets you preview and trim available replays and open them in the editor. Quality options, captions and event markers depend on the source. You can also import local video.
+- **Video downloads.** A Bilibili video task can retrieve and render available danmaku. Other video sources may offer different capabilities.
+- **Uploads.** Choose **Do not upload**, **Bilibili** or **YouTube**. Authorize an account before uploading. YouTube is an upload destination and is outside the live recording list above.
 
-- **Livestream recording:** Capture a live stream according to its state and the task settings.
-- **Danmaku recording / rendering:** Save supported live chat and render it with a video according to your settings.
-- **Video downloads:** Different from live recording. The task UI documents Bilibili video danmaku download; other video sources may have different limitations.
-- **Uploads:** The task interface provides **Do not upload, Bilibili, and YouTube**. **YouTube uploading is not a claim of YouTube livestream recording support.**
-
-For first-time setup, see [How to record a livestream on Windows](quick-start.en.md). Verify a local video file first, then enable chat recording, rendering or optional uploads. Report compatibility issues through [GitHub Issues](https://github.com/jiabenguiyin/DMRStudio/issues) without exposing login cookies or tokens.
+Only save and publish material you have permission to use. Include the build, platform and redacted logs when [reporting a compatibility issue](https://github.com/jiabenguiyin/DMRStudio/issues).
