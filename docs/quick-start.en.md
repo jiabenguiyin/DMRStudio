@@ -49,11 +49,25 @@ Editing is optional. A full replay can go straight to the upload queue.
 
 ![Text, overlays, video and audio tracks in the Video Editor](screenshots/v1.1/en-workbench.png)
 
-1. In **Video Editor**, import a file or pick a recording. Double-click the media or drag it onto the main track. Press Space to play or pause, `S` to split and `Ctrl+Z` to undo. Drag either end to trim.
-2. Open **Captions** to transcribe the timeline, or right-click an audible clip and select **Transcribe clip**. Whisper Tiny is built in. Try FunASR for Mandarin, Faster-Whisper for multilingual audio or WhisperX for Mandarin alignment.
-3. Studio automatically divides audio longer than 15 minutes into sections. It reads up to six extra seconds on each side of a boundary and joins the results on the original timeline. The source video stays intact.
-4. Select a timecode to seek and use the speaker button to hear a line. Edit the text or open **Edit SRT** to change timing. Add captions to the timeline or export the SRT before closing.
-5. Choose **Advanced → Copy timeline** to adjust transitions, keyframes and layers. Allow disk space for the copy. Alternatively, use **Export video** in the workbench and check **Exports**.
+### Trim the wait before a stream starts
+
+These steps apply to **1.1 build 45**. A [one-page illustrated guide](screenshots/v1.1/zh-quick-edit.png) is also available in Chinese.
+
+1. **Open a replay.** In Render Center, select **Edit** next to a finished video. Video Editor creates a project with the video on the main track and keeps your previous project. To choose a segment or the original recording, select **Edit clips** in Recording History.
+2. **Find the first frame to keep.** Press `J` or click the blue time below the preview. Enter a time such as `01:23:45` and press Enter. Space plays or pauses. The left and right arrows step one frame at a time.
+3. **Trim the start.** Select the clip on the main track. Drag its left edge to the playhead or press `Q`. The main track closes the gap. If you remove the first two seconds, the project now starts at the original two-second mark and keeps the ending.
+4. **Trim the end.** Move to the desired end, then drag the right edge to the playhead or press `W`. Press `S` to split a clip or `Ctrl+Z` to undo.
+5. **Save a separate file.** Choose **Export video**, check the destination and select **Start export**. Open **Exports** to preview the result or open its folder. Your original stays intact.
+
+For local media, select **Import** or drop files into Video Editor to place them directly on the timeline. To keep files in the bin for later, right-click **Import** and select **Import to bin only**. Double-click a file already in the bin to add it to the timeline.
+
+**For advanced editing**, choose **Advanced → Copy timeline**. Allow disk space for the copy. On an empty timeline in the advanced editor, your first import places video and audio on separate tracks. Later imports stay in the bin so you can choose where to place them.
+
+### Add captions
+
+1. Open **Captions** to transcribe the timeline, or right-click an audible clip and select **Transcribe clip**. Whisper Tiny is built in. Try FunASR for Mandarin, Faster-Whisper for multilingual audio or WhisperX for Mandarin alignment.
+2. Studio automatically divides audio longer than 15 minutes into sections. It reads up to six extra seconds on each side of a boundary and joins the results on the original timeline. The source video stays intact.
+3. Select a timecode to seek and use the speaker button to hear a line. Edit the text or open **Edit SRT** to change timing. Add captions to the timeline or export the SRT before closing.
 
 **Resume a run** by returning to the same project, range, audio tracks and recognition settings. Select **Resume**. Studio keeps up to eight incomplete runs locally for seven days. If progress is available only on the current page, keep it open.
 

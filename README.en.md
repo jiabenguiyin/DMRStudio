@@ -8,7 +8,7 @@
 <h1 align="center">DMR Studio 1.1</h1>
 
 <p align="center"><strong>Automatically record livestreams on Windows, keep the live chat and publish multipart replays.</strong></p>
-<p align="center"><a href="README.md">简体中文</a> · English &nbsp; / &nbsp; Windows x64 &nbsp; / &nbsp; build 44</p>
+<p align="center"><a href="README.md">简体中文</a> · English &nbsp; / &nbsp; Windows x64 &nbsp; / &nbsp; build 45</p>
 
 <p align="center">
   <strong><a href="https://github.com/jiabenguiyin/DMRStudio/releases/latest/download/DMRStudio-Setup-1.1.exe">Download for Windows ↓</a></strong> &nbsp; · &nbsp;
@@ -26,6 +26,8 @@
   <br>
   <sub>Studio 1.1 with sample projects &nbsp; · &nbsp; <a href="docs/screenshots/v1.1/en-home-light.png">Light</a> &nbsp; / &nbsp; <a href="docs/screenshots/v1.1/en-home-dark.png">Dark</a></sub>
 </p>
+
+**Build 45 · Trim a replay right after recording.** Select **Edit** beside a finished video in Render Center to open it on a new timeline. In Recording History, choose **Edit clips** to pick the original or the danmaku version. [See the trimming guide](docs/quick-start.en.md#edit-and-caption-a-replay).
 
 ## A new look in 1.1
 
@@ -50,7 +52,7 @@ Home shows which rooms are recording, how long each session has run and where yo
 <details>
 <summary>Optional tools for captions and highlights</summary>
 
-Import a replay into the [Video Editor](docs/screenshots/v1.1/en-workbench.png). Press <kbd>S</kbd> to split a segment or open the [advanced editor](docs/screenshots/v1.1/en-advanced.png) for overlays, transitions, masks and keyframes.
+Drop a file into the [Video Editor](docs/screenshots/v1.1/en-workbench.png). Press <kbd>J</kbd> to jump to a time, <kbd>Q</kbd> to trim the clip before the playhead or <kbd>W</kbd> to trim after it. Open the [advanced editor](docs/screenshots/v1.1/en-advanced.png) for overlays, transitions, masks and keyframes.
 
 Transcribe long recordings in sections, review a single draft with the original timestamps and export SRT. Whisper Tiny is built in. FunASR, Faster-Whisper and WhisperX run locally after an initial download.
 

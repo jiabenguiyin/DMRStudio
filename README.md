@@ -8,7 +8,7 @@
 <h1 align="center">DMR Studio 1.1</h1>
 
 <p align="center"><strong>开播自动录，回放带弹幕。支持多直播间监控和 B 站分 P 投稿。</strong></p>
-<p align="center">简体中文 · <a href="README.en.md">English</a> &nbsp; / &nbsp; Windows x64 &nbsp; / &nbsp; build 44</p>
+<p align="center">简体中文 · <a href="README.en.md">English</a> &nbsp; / &nbsp; Windows x64 &nbsp; / &nbsp; build 45</p>
 
 <p align="center">
   <strong><a href="https://github.com/jiabenguiyin/DMRStudio/releases/latest/download/DMRStudio-Setup-1.1.exe">下载 Windows 安装包 ↓</a></strong> &nbsp; · &nbsp;
@@ -26,6 +26,8 @@
   <br>
   <sub>1.1 实际界面 · 使用演示数据 &nbsp; · &nbsp; <a href="docs/screenshots/v1.1/zh-home-light.png">浅色</a> &nbsp; / &nbsp; <a href="docs/screenshots/v1.1/zh-home-dark.png">深色</a></sub>
 </p>
+
+**build 45 · 录完直接剪。** 在「渲染中心」点已完成成片旁的「剪辑」，视频会自动放进新项目。也可以从「录制历史」选原片或弹幕版。[查看一页剪辑图解](docs/screenshots/v1.1/zh-quick-edit.png)
 
 ## 1.1 界面焕新
 
@@ -50,7 +52,7 @@
 <details>
 <summary>可选工具 · 给回放加字幕或剪出片段</summary>
 
-[剪辑工作台](docs/screenshots/v1.1/zh-workbench.png)可以从录制历史导入文件，按 <kbd>S</kbd> 分割片段。需要画中画、转场、蒙版或关键帧时，再进入[专业剪辑](docs/screenshots/v1.1/zh-advanced.png)。
+把文件拖进[剪辑工作台](docs/screenshots/v1.1/zh-workbench.png)即可开始。按 <kbd>J</kbd> 输入时间，按 <kbd>Q</kbd> 剪掉播放头左侧，按 <kbd>W</kbd> 剪掉右侧。想加画中画、转场、蒙版或关键帧时，再进入[专业剪辑](docs/screenshots/v1.1/zh-advanced.png)。
 
 长回放可按原时间码分段识别，合并成一份字幕草稿，逐句校对后导出 SRT。内置 Whisper Tiny，可选 FunASR、Faster-Whisper 和 WhisperX。可选模型首次下载后在本机运行。
 
